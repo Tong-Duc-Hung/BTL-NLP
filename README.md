@@ -18,12 +18,19 @@ This repository contains the source code, execution logs, and final report for e
 ```text
 BTL-NLP/
 ├── README.md
-├── kg_construction_ieee_report.pdf    # Final IEEE-format report
+├── Nhom20.pdf                         # Final IEEE-format report
 ├── track1_transformer_scratch.ipynb   # Track 1 code, logs & evaluation outputs
 └── track2_minicpm_sft_dpo.ipynb       # Track 2 code, logs & evaluation outputs
 ```
 
 *(Full training logs, evaluation metrics, error analysis, and plots are preserved directly in the notebook cell outputs.)*
+
+## Generated Outputs & Artifacts (Google Drive)
+
+Due to GitHub file-size limits, all generated checkpoints, LoRA adapters, prediction files, figures, and merged Knowledge Graphs are hosted separately by track on Google Drive: **[Download Outputs from Google Drive](https://drive.google.com/drive/folders/1FtmuEz_h62DbjvlEgKcFxj3d-im7ixKc?usp=sharing)**
+
+- **`track1_output.zip` (Track 1 — From-Scratch Transformer):** Includes `tokenizer_bpe.json`, `predicate_mapper.json`, model checkpoints (`best_single.pt`), test predictions (`test_predictions.jsonl`), evaluation summaries (`result_summary.json`, `track1_complete_report.json`, `ieee_track1_complete_summary.md`), `qualitative_examples.json`, 5 figures (`fig1`–`fig5`), and merged KG exports (`merged_kg_test.graphml`, `merged_kg_test.json`).
+- **`track2_output.zip` (Track 2 — MiniCPM5-2B SFT + DPO):** Includes `config.json`, `webnlg_core.py`, DPO preference pairs, LoRA adapters (including the selected DPO adapter at step 81), test/validation predictions, evaluation reports, figures, and merged KG exports (TSV & JSON).
 
 ## Summary of Main Results (Official Test Set)
 
